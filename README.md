@@ -23,7 +23,7 @@ lake env lean FullKernelAudit.lean
 
 
 
-# Verification of the SDP V3 manuscript
+# Verification of the SDP manuscript
 
 The manuscript is [An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvature Bound for Elliptope Factorizations](paper/sharp_psd_v3_revised.pdf). [Paper.lean](lean/Paper.lean) imports the manuscript interface. [PaperAudit.lean](lean/PaperAudit.lean) reports the transitive axiom dependencies of its 86 declarations. The table uses the manuscript numbering and LaTeX labels.
 
