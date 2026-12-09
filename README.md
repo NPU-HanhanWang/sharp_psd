@@ -81,4 +81,3 @@ lake build Paper PaperAudit
 ```
 
 The expected audit lists 86 entries, each with axiom dependencies contained in `[propext, Classical.choice, Quot.sound]`. [AUDIT_LOG.txt](lean/AUDIT_LOG.txt) records the build result and the axiom output for this revision.
-
