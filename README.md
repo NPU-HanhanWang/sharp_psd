@@ -63,15 +63,6 @@ The manuscript is [An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvat
 | Theorem 6.2, `thm:infimum` | `paper_infimum`, `paper_fixed_dimension_approximation` | Infimum over the full class and approximation with the frame, projection and row count fixed |
 | §§7.1–7.2 | `paper_gram_distance`, `paper_matching_cost_rank`, `paper_matching_cost_exactness`, `paper_diagonal_rank_scaling`, `paper_gap_positive_curvature`, `paper_scaling_curvature` | Gram separation, the paired block example above the uniform cutoff, and the positive-curvature alternative and scaling argument |
 
-## Conventions and scope
-
-- `hessForm` is the curvature form \(h_Q\). The full Riemannian Hessian quadratic form has twice that value. The operator theorem for the spectrum uses the full normalization. `TauConcave` uses \(\tau/2\) with `hessForm`.
-- `Paper11.valCut` and `Paper11.valSDP` are the suprema of the sign and elliptope objective sets. `Paper11.valLowerSDP q = -valSDP (-q)` is the attained lower elliptope endpoint. The dual attainment proof in Lean appends a zero column to an optimal Gram factor and applies the Hessian null-direction test. The coordinate stationarity predicate is combined with zero concavity for second-order criticality.
-- `Paper11.strictMaximum` uses the finite-product distance on entries. This distance and the Frobenius norm induce the same topology. Strictness is measured modulo right multiplication by an orthogonal matrix. In Theorems 6.1 and 6.2, nonglobality has an explicit higher-value feasible factor.
-- The orthogonal complement in Proposition 5.4 is modeled by the kernel of the tangent moment map. The kernel characterization gives the geometric correspondence directly. The quotient count records the same dimension separately.
-- The perturbation is `B₀ = Σ_l u_l u_lᵀ` for an orthonormal family of `m = c - 1` vectors. `rankOneSum_projection` proves idempotence and PSD of both `B₀` and `I - B₀`. The construction chooses the family orthogonal to `e` and the columns of `Y` and uses `B₀ * Y = 0` for stability. `frameTransverseMargin_eq_paper` identifies the spectral gap used in Lean with `eq:mu` in the full-Hessian normalization. `paper_high_rank` uses `ε = 0` when `c = 1` and a positive step below both `a - 1` and `μ / 2` when `c ≥ 2`.
-- The interface covers the mathematical results proved in the manuscript. The manuscript-to-Lean translation is recorded by this table. Related-work attributions and open questions are part of the prose.
-
 ## Reproduce
 
 Use Lean 4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, as pinned in the [toolchain file](lean/lean-toolchain) and [Lake manifest](lean/lake-manifest.json). The [README](README.md) gives setup and reproduction commands.
