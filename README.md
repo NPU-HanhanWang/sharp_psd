@@ -13,7 +13,7 @@ lake build Paper PaperAudit Verify11 Audit11.Research Audit11.Cube.CubeSpectralC
 lake env lean FullKernelAudit.lean
 ```
 
-`Paper.lean` imports the manuscript-facing declarations. `Paper/MainResults.lean` gives the main theorem interfaces. `PaperAudit.lean` lists the declarations and their axiom dependencies.
+[`Paper.lean`](Paper.lean) imports the manuscript-facing declarations. [`Paper/MainResults.lean`](Paper/MainResults.lean) gives the main theorem interfaces. [`PaperAudit.lean`](PaperAudit.lean) lists the declarations and their axiom dependencies.
 
 
 
@@ -25,7 +25,7 @@ lake env lean FullKernelAudit.lean
 
 # Verification of the SDP manuscript
 
-The manuscript is [An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvature Bound for Elliptope Factorizations](paper/sharp_psd_v3_revised.pdf). [Paper.lean](lean/Paper.lean) imports the manuscript interface. [PaperAudit.lean](lean/PaperAudit.lean) reports the transitive axiom dependencies of its 86 declarations. The table uses the manuscript numbering and LaTeX labels.
+This formalization accompanies *An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvature Bound for Elliptope Factorizations*. [Paper.lean](Paper.lean) imports the manuscript interface. [PaperAudit.lean](PaperAudit.lean) reports the transitive axiom dependencies of its 86 declarations. The table uses the manuscript numbering and LaTeX labels.
 
 ## Correspondence
 
@@ -65,10 +65,10 @@ The manuscript is [An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvat
 
 ## Reproduce
 
-Use Lean 4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, as pinned in the [toolchain file](lean/lean-toolchain) and [Lake manifest](lean/lake-manifest.json). The [README](README.md) gives setup and reproduction commands.
+Use Lean 4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, as pinned in the [toolchain file](lean-toolchain) and [Lake manifest](lake-manifest.json). See the [build instructions above](#lean-formalization) for setup and reproduction.
 
 ```text
 lake build Paper PaperAudit
 ```
 
-The expected audit lists 86 entries, each with axiom dependencies contained in `[propext, Classical.choice, Quot.sound]`. [AUDIT_LOG.txt](lean/AUDIT_LOG.txt) records the build result and the axiom output for this revision.
+The expected audit lists 86 entries, each with axiom dependencies contained in `[propext, Classical.choice, Quot.sound]`. [`FullKernelAudit.lean`](FullKernelAudit.lean) checks the axiom dependencies of the full project.
