@@ -1,4 +1,4 @@
-# SDP V3 Lean formalization
+# Lean formalization
 
 Lean 4 development for the elliptope Burer–Monteiro exactness threshold, the SDP-range curvature bound, and their sharpness results.
 
