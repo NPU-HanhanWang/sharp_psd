@@ -61,7 +61,7 @@ The manuscript is [An Exact PSD Cost-Rank Threshold and a Sharp SDP-Range Curvat
 | §6.1, perturbation in the proof of `thm:highrank` | `paper_perturbation_margin`, `paper_perturbation`, `paper_perturbation_strict` | Attainment of the transverse maximum on a nonempty unit slice, and stability and strict local maximality under `2 * ε < μ` when `B * Y = 0` and `I - B` is PSD |
 | Theorem 6.1, `thm:highrank` | `paper_high_rank`, `paper_high_rank_fixed_family`, `paper_all_ones_rank` | All five conclusions, with the rank-one optimizer and a better feasible factor. The fixed family has the manuscript's perturbation conditions |
 | Theorem 6.2, `thm:infimum` | `paper_infimum`, `paper_fixed_dimension_approximation` | Infimum over the full class and approximation with the frame, projection and row count fixed |
-| §§7.1–7.2 | `paper_gram_distance`, `paper_matching_cost_rank`, `paper_matching_cost_exactness`, `paper_diagonal_rank_scaling`, `paper_gap_positive_curvature`, `paper_scaling_curvature` | Gram separation, the paired block example above the uniform cutoff, and the positive-curvature alternative and scaling argument |
+| §§7 | `paper_gram_distance`, `paper_matching_cost_rank`, `paper_matching_cost_exactness`, `paper_diagonal_rank_scaling`, `paper_gap_positive_curvature`, `paper_scaling_curvature` | Gram separation, the paired block example above the uniform cutoff, and the positive-curvature alternative and scaling argument |
 
 ## Reproduce
 
