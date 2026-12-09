@@ -1,0 +1,9 @@
+.lake/
+.olean
+*.ilean
+*.trace
+*.o
+*.so
+*.dylib
+.DS_Store
+build.log
